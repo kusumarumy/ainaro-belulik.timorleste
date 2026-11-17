@@ -4,7 +4,7 @@ const GITHUB_RAW =
   "https://raw.githubusercontent.com/kusumarumy/web_timorleste/main";
 
 const v = (name: string) =>
-  `${GITHUB_RAW}/public/data/${name}.geojson`;
+  `${R2}/vector/${name}.geojson`;
 
 const r2Vector = (name: string) =>
   `${R2}/vector/${name}.geojson`;
